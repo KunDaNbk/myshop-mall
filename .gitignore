@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+cheese.log
+.DS_Store
+*.local
+.env
+myshop.zip
+myshop-2.zip
+tmp_uploads/
+uploads/
+Thumbs.db
+.idea/
+.vscode/
